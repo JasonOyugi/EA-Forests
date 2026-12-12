@@ -14,7 +14,6 @@ import {
 import { CommandSearch, SearchTrigger } from "@/components/command-search"
 import { ModeToggle } from "@/components/mode-toggle"
 import { getAppUrl } from "@/lib/utils"
-import { SAMPLE_DASHBOARD_PATH } from "@/app/asset-intelligence-sample/paths"
 
 const marketsNavItems = [
   { label: "Seed & Seedlings", href: "/shop/seedlings" },
@@ -28,18 +27,6 @@ const modelsNavItems = [
   { label: "Roundwood Production", href: "/models/model-3" },
   { label: "Clonal Nursery", href: "/models/clonal-eucalyptus-nursery" },
 ] as const
-
-/** Blurs a nav destination that isn't live yet on hover, popping a "Preview" badge on top of it. */
-function PreviewWrap({ children }: { children: React.ReactNode }) {
-  return (
-    <span className="group/preview relative inline-flex">
-      <span className="transition-[filter] duration-200 group-hover/preview:blur-[1.5px]">{children}</span>
-      <span className="pointer-events-none absolute inset-0 flex scale-90 items-center justify-center whitespace-nowrap rounded-md bg-foreground/80 text-[9px] font-semibold uppercase tracking-[0.2em] text-background opacity-0 shadow-sm transition-all duration-150 group-hover/preview:scale-100 group-hover/preview:opacity-100">
-        Preview
-      </span>
-    </span>
-  )
-}
 
 export function SiteHeader() {
   const [searchOpen, setSearchOpen] = React.useState(false)
@@ -87,11 +74,9 @@ export function SiteHeader() {
                 </NavigationMenuContent>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <PreviewWrap>
-                  <NavigationMenuTrigger className="h-9 bg-transparent px-3 text-sm font-medium hover:bg-accent data-[state=open]:bg-accent/50 dark:text-foreground">
-                    Models
-                  </NavigationMenuTrigger>
-                </PreviewWrap>
+                <NavigationMenuTrigger className="h-9 bg-transparent px-3 text-sm font-medium hover:bg-accent data-[state=open]:bg-accent/50 dark:text-foreground">
+                  Models
+                </NavigationMenuTrigger>
                 <NavigationMenuContent>
                   <ul className="grid w-56 gap-1 p-2">
                     {modelsNavItems.map((item) => (
@@ -113,28 +98,8 @@ export function SiteHeader() {
           </NavigationMenu>
           <div className="ml-auto flex items-center gap-2">
             <Button variant="ghost" asChild size="sm" className="hidden sm:flex">
-              <Link to={SAMPLE_DASHBOARD_PATH} className="dark:text-foreground">
-                Dashboard
-              </Link>
-            </Button>
-            <Button variant="ghost" asChild size="sm" className="hidden sm:flex">
-              <a
-                href={getAppUrl("/landing")}
-                rel="noopener noreferrer"
-                target="_blank"
-                className="dark:text-foreground"
-              >
-                Landing Page
-              </a>
-            </Button>
-            <Button variant="ghost" asChild size="sm" className="hidden sm:flex">
-              <a
-                href="https://github.com/silicondeck/shadcn-dashboard-landing-template"
-                rel="noopener noreferrer"
-                target="_blank"
-                className="dark:text-foreground"
-              >
-                GitHub
+              <a href={getAppUrl("/landing")} className="dark:text-foreground">
+                Home
               </a>
             </Button>
             <ModeToggle />
