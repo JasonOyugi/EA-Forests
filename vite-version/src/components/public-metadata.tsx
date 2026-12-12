@@ -1,7 +1,7 @@
 import { useEffect } from "react"
 import { useLocation } from "react-router-dom"
 
-const siteUrl = (import.meta.env.VITE_PUBLIC_SITE_URL || "https://ea-forests-public.vercel.app").replace(/\/$/, "")
+const siteUrl = (import.meta.env.VITE_PUBLIC_SITE_URL || "https://eaforests.com").replace(/\/$/, "")
 
 function routeMetadata(pathname: string) {
   if (pathname.startsWith("/shop/seedlings")) {
@@ -32,6 +32,12 @@ function routeMetadata(pathname: string) {
     return {
       title: "Forestry Models | EA Forests",
       description: "Explore practical forestry site, production, nursery, and commercial analysis tools for East Africa.",
+    }
+  }
+  if (pathname.startsWith("/asset-intelligence")) {
+    return {
+      title: "Asset Intelligence Sample | EA Forests",
+      description: "A sample forest portfolio showing how a valued forest asset is tracked: performance, volume, payments and the map.",
     }
   }
   if (pathname !== "/" && pathname !== "/landing") {

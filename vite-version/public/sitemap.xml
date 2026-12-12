@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ea-forests-public.vercel.app/</loc></url>
-  <url><loc>https://ea-forests-public.vercel.app/shop/seedlings</loc></url>
-  <url><loc>https://ea-forests-public.vercel.app/shop/forests-land</loc></url>
-  <url><loc>https://ea-forests-public.vercel.app/shop/wood-markets-map</loc></url>
-  <url><loc>https://ea-forests-public.vercel.app/models</loc></url>
-  <url><loc>https://ea-forests-public.vercel.app/models/site-species-analysis</loc></url>
-  <url><loc>https://ea-forests-public.vercel.app/models/model-2</loc></url>
-  <url><loc>https://ea-forests-public.vercel.app/models/model-3</loc></url>
-  <url><loc>https://ea-forests-public.vercel.app/models/clonal-eucalyptus-nursery</loc></url>
+  <url><loc>https://eaforests.com/</loc></url>
+  <url><loc>https://eaforests.com/landing</loc></url>
+  <url><loc>https://eaforests.com/shop/seedlings</loc></url>
+  <url><loc>https://eaforests.com/shop/forestry-services</loc></url>
+  <url><loc>https://eaforests.com/shop/wood-markets-map</loc></url>
+  <url><loc>https://eaforests.com/models</loc></url>
+  <url><loc>https://eaforests.com/models/site-species-analysis</loc></url>
+  <url><loc>https://eaforests.com/models/model-2</loc></url>
+  <url><loc>https://eaforests.com/models/model-3</loc></url>
+  <url><loc>https://eaforests.com/models/clonal-eucalyptus-nursery</loc></url>
+  <url><loc>https://eaforests.com/asset-intelligence/sample</loc></url>
 </urlset>
