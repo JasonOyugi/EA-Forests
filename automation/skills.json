@@ -12,6 +12,22 @@
     {
       "identifier": "sequenzy-email-marketing",
       "project": true
+    },
+    {
+      "identifier": "skills-sh/101-skills/superpowers/web-search",
+      "project": true
+    },
+    {
+      "identifier": "skills-sh/199-biotechnologies/claude-deep-research-skill/deep-research",
+      "project": true
+    },
+    {
+      "identifier": "skills-sh/addyosmani/web-quality-skills/accessibility",
+      "project": true
+    },
+    {
+      "identifier": "skills-sh/addyosmani/web-quality-skills/seo",
+      "project": true
     }
   ]
 }
